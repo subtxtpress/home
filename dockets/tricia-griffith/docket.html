@@ -53,16 +53,18 @@
       --text-heading:     #241620;
       --text-body:        #44373C;
       --text-label:       #7A5063;
-      --text-muted:       rgba(68,55,60,0.45);
+      --text-muted:       rgba(68, 55, 60, 0.45);
       --accent:           rgb(224,164,129);
       --accent-border:    rgba(224,164,129,0.40);
-      --border-light:     rgba(221,208,188,0.55);
-      --border-mid:       rgba(180,140,100,0.22);
+      --border-light:     rgba(221, 208, 188, 0.55);
+      --border-mid:       rgba(180, 140, 100, 0.22);
+      --grad-neutral:     linear-gradient(to right, #DDD0BC, rgb(224,164,129));
       --status-open:      #2E7D32;
       --status-closed:    #B71C1C;
     }
     html { 
-      scroll-behavior: smooth; }
+      scroll-behavior: smooth; 
+    }
     body { 
       font-family: 'Inter', sans-serif; 
       background: var(--surface-page); 
@@ -394,20 +396,28 @@
       font-weight: 600; 
       color: var(--text-heading); 
     }
-    .filing-note { 
-      margin-top: 8px; 
-      padding: 14px 20px; 
-      background: var(--surface-elevated); 
-      border-left: 3px solid var(--carmine); 
-      border-radius: 0 6px 6px 0; 
-      font-size: 13px; 
-      line-height: 1.75; 
-      color: var(--text-body); 
+    .filing-note {
+      margin-top: 8px;
+      padding: 14px 20px;
+      background: var(--surface-elevated);
+      border-left: 3px solid var(--carmine);
+      border-radius: 0 6px 6px 0;
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--text-body);
     }
     .filing-note p {
+      margin: 1% 0;
       font-size: smaller;
       text-align: justify;
-      background: var(--surface-elevated);
+    }
+    .list-of-things li {
+      margin: 1% 5%;
+      font-size: smaller;
+    }
+    .sub-list {
+      margin: 0 5%;
+      list-style-type: lower-alpha;
     }
     /* Numbered filings (PACER/ECF style) */
     .filings.numbered .filing { 
@@ -1064,7 +1074,9 @@
               <div class="filing-content">
                 <span class="filing-bold">Scheduling Activity</span> on May 28, 2026.
                   <div class="filing-note">
-                    Status Hearing scheduled for August 12, 2026 @ 11:00 AM.
+                    <p>
+                      Status Hearing scheduled for August 12, 2026 @ 11:00 AM.
+                    </p>
                   </div>
               </div>
           </div>
@@ -1112,7 +1124,28 @@
               <div class="filing-content">
                 <span class="filing-bold">Scheduling Activity</span> on November 5, 2026.
                   <div class="filing-note">
-                    Status Conference scheduled for January 12, 2027 @ 02:00 PM.
+                    <p>
+                      Status Conference scheduled for January 12, 2027 @ 02:00 PM.
+                    </p>
+                  </div>
+              </div>
+          </div>
+          <!-- November 2026-->
+          <div class="filing">
+            <div class="filing-date">11-19-2026</div>
+            <div class="filing-num"></div>
+              <div class="filing-content">
+                Judge Jones issues an <a class="filing-link" href="https://drive.google.com/file/d/1FrSsCkj3tMZs8VBL5Y7PLtRiWebwXZmZ/view?usp=drive_link" target="_blank">Order</a> on November 19, 2026.
+                  <div class="filing-note">
+                    <p>
+                      On this day came to be heard Linda C. Mills' Motion in Limine Regarding Patricia Griffith's Standing in the above styled and numbered cause, and the Court finds that the Motion should be GRANTED.
+                    </p>
+                    <p>
+                      IT IS THEREFORE ORDERED that <strong>Patricia Griffith lacks standing to further participate in the above-entitled cause and is dismissed as a party to the proceeding</strong>.
+                    </p>
+                    <p>
+                      IT IS FURTHER ORDERED that Patricia Griffith's Creditor's Objection & Opposition to Appointment of Proposed Executor filed on April 29, 2026, is hereby dismissed with prejudice.
+                    </p>
                   </div>
               </div>
           </div>
@@ -1122,7 +1155,9 @@
               <div class="filing-content">
                 <span class="filing-bold">Status Hearing</span> on January 27, 2027.
                   <div class="filing-note">
-                    Dallas Probate Court 3 in Dallas, TX @ 02:00 PM.
+                    <p>
+                      Dallas Probate Court 3 in Dallas, TX @ 02:00 PM. 
+                    </p>
                   </div>
               </div>
           </div>
